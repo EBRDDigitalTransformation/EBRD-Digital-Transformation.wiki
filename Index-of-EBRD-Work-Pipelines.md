@@ -4,7 +4,7 @@
 EBRD UNCITRAL Public Procurement Initiative is a technical cooperation programme initiated in 2011 in collaboration with the United Nations Commission for International Trade Law (UNCITRAL) and dedicated to promoting modern procurement best practice. The EBRD UNCITRAL Initiative works with governments in the EBRD region interested in updating their national public procurement regulatory framework to the standards of the 2011 UNCITRAL Public Procurement Model Law. Presently, the TC activities are focused on standard-setting for digital procurement and regulatory reforms in Egypt, Moldova, Tunisia and Ukraine.
 
 List of projects:
-##### Ukraine
+
 | Country | Project| Description | GitHub Repository |
 | --- | --- | --- | --- |
 | Ukraine | **Prozorro Sale** | ProZorro.Sale is a pioneering approach to help governments tap into the hidden potential of their assets and generate more revenue for the state. With a radically transparent design, and with open and fair bidding, the online auction system allows government agencies to sell or lease items that were previously impossible or very inefficient to trade. Transactions through the system have added more than US$870 million to Ukraine’s national and local budgets in the last three years. |*[Prozorro Sale](https://github.com/EBRD-ProzorroSale)* |
