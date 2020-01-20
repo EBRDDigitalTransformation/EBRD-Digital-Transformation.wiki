@@ -5,9 +5,9 @@ EBRD UNCITRAL Public Procurement Initiative is a technical cooperation programme
 
 List of projects:
 ##### Ukraine
-| Project| Description | GitHub Repository |
-| --- | --- | --- |
-| **Prozorro Sale** | ProZorro.Sale is a pioneering approach to help governments tap into the hidden potential of their assets and generate more revenue for the state. With a radically transparent design, and with open and fair bidding, the online auction system allows government agencies to sell or lease items that were previously impossible or very inefficient to trade. Transactions through the system have added more than US$870 million to Ukraine’s national and local budgets in the last three years. |*[Prozorro Sale](https://github.com/EBRD-ProzorroSale)* |
+| Country | Project| Description | GitHub Repository |
+| --- | --- | --- | --- |
+| Ukraine | **Prozorro Sale** | ProZorro.Sale is a pioneering approach to help governments tap into the hidden potential of their assets and generate more revenue for the state. With a radically transparent design, and with open and fair bidding, the online auction system allows government agencies to sell or lease items that were previously impossible or very inefficient to trade. Transactions through the system have added more than US$870 million to Ukraine’s national and local budgets in the last three years. |*[Prozorro Sale](https://github.com/EBRD-ProzorroSale)* |
 
 ***
 
