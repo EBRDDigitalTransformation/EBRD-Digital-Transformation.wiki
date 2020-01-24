@@ -1,14 +1,5 @@
 # EBRD Work Pipelines
 
-EBRD Legal Transition Programme is structured around six Work Pipelines:
-* EBRD UNCITRAL Public Procurement Initiative
-* EBRD GPA Technical Cooperation Facility
-* EBRD Open Government Lab
-* Tribunal Skills for Public Procurement Review Bodies
-* Digital Public Procurement
-* Facilitating SMEs’ Participation in Electronic Public Tenders
-
-***
 
 ### EBRD UNCITRAL Public Procurement Initiative
 EBRD UNCITRAL Public Procurement Initiative is a technical cooperation programme initiated in 2011 in collaboration with the United Nations Commission for International Trade Law (UNCITRAL) and dedicated to promoting modern procurement best practice. The EBRD UNCITRAL Initiative works with governments in the EBRD region interested in updating their national public procurement regulatory framework to the standards of the 2011 UNCITRAL Public Procurement Model Law. Presently, the TC activities are focused on standard-setting for digital procurement and regulatory reforms in Egypt, Moldova, Tunisia and Ukraine.
