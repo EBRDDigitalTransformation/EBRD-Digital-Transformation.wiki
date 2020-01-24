@@ -10,8 +10,7 @@ List of projects:
 
 | Country | Project| Description | Additional Information |
 | --- | --- | --- | --- |
-| Ukraine | **Prozorro Sale** | ProZorro.Sale is a pioneering approach to help governments tap into the hidden potential of their assets and generate more revenue for the state. With a radically transparent design, and with open and fair bidding, the online auction system allows government agencies to sell or lease items that were previously impossible or very inefficient to trade. Transactions through the system have added more than US$870 million to Ukraine’s national and local budgets in the last three years. |*[Wiki summary](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Prozorro.Sale)* 
-*[Prozorro Sale GitHub](https://github.com/EBRD-ProzorroSale)* |
+| Ukraine | **Prozorro Sale** | ProZorro.Sale is a pioneering approach to help governments tap into the hidden potential of their assets and generate more revenue for the state. With a radically transparent design, and with open and fair bidding, the online auction system allows government agencies to sell or lease items that were previously impossible or very inefficient to trade. Transactions through the system have added more than US$870 million to Ukraine’s national and local budgets in the last three years. |*[Wiki summary](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Prozorro.Sale)* *[Prozorro Sale GitHub](https://github.com/EBRD-ProzorroSale)* |
 
 ***
 
