@@ -12,3 +12,5 @@
     * Create or update the *wiki* tab related to the repository. The main goal of this wiki is to store all the functional and technical documentation related to the repository. The documentation can be added in the following ways:
       * Directly as *wiki* sections (recommended) with a table of contents.
       * Attaching documentation in files, such as Word, Excel, images, etc. Sections must be created in order to keep ordered the documentation.
+
+5. Prepare a summary case study for the project, following the recommended template: https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Template-for-summary-case-study
