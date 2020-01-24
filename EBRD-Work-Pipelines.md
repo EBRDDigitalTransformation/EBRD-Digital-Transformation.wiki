@@ -24,7 +24,7 @@ List of projects:
 | TBD | TBD | TBD | TBD |
 ***
 
-### Open Data Open Government in Public Procurement - PENDING VALIDATION
+### Open Data Open Government in Public Procurement
 Pipeline started in 2015 in Ukraine in collaboration with Transparency International Ukraine and Open Contracting Partnership (www.open-contracting.org) to research, innovate and pilot policies for digital government building on the concepts of Open Government and ‘civic tech for public service’. Pilot TC projects are exploring Open Government approach to public policy and prototype rules and digital tools for shared/collaborative public service by public and private sector. Latest projects are testing open online marketplaces for buying and selling for public sector as well as data-driven reporting, monitoring and audit methodologies for government enforcement agencies. Lab pilot projects have been developed with Armenia, Belarus, Moldova, Kazakhstan, the Kyrgyz Republic, Slovak Republic and Ukraine.
 
 List of projects:
@@ -46,7 +46,7 @@ List of projects:
 
 ***
 
-### Digital Public Procurement - PENDING VALIDATION
+### Digital Public Procurement
 To promote Digital Public Procurement and Open Data in Public Procurement, the LTP is working with Transparency International on pilot projects developed in cooperation with the Open Contracting Partnership (www.open-contracting.org) and DIGIWHIST http://digiwhist.eu/ . The objective is to develop new reporting, monitoring and audit methodologies for fully digital public procurement cycle building on Open Data standards to promote Open Government and effectively engage civil society in active dialogue with public authorities about public procurement outcomes. 
 
 List of projects:
