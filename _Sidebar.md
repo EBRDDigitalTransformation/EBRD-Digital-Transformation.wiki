@@ -2,7 +2,7 @@
 
 [**EBRD Work Pipelines**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Work-Pipelines)
 
-[**List of projects**]()
+[**List of projects**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Work-Pipelines)
 * [**Prozorro.Sale**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Prozorro.Sale)
 
 [**EBRD GitHub collaboration**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Template-for-summary-case-study)
