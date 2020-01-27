@@ -9,7 +9,7 @@
 4. Create the repositories inside the Organization. Each repository must include:
     * At least one branch (master) with the source code.
     * ***README.md*** file with a brief description of the initial commit / new features of the version. It is mandatory to keep updated this file, referencing the **version number**.
-    * License each repository containing source code as [GNU General Public License v3.0](https://choosealicense.com/licenses/lgpl-3.0/) or [Apache License 2.0](https://choosealicense.com/licenses/apache-2.0/) (upon EBRD Operation Leader's approval)
+    * License each repository containing source code as [GNU General Public License v3.0](https://choosealicense.com/licenses/lgpl-3.0/) or [Apache License 2.0](https://choosealicense.com/licenses/apache-2.0/) (upon EBRD Operation Leader's approval).
     * Create or update the *wiki* tab related to the repository. The main goal of this wiki is to store all the functional and technical documentation related to the repository. The documentation can be added in the following ways:
       * Directly as *wiki* sections (recommended) with a table of contents.
       * Attaching documentation in files, such as Word, Excel, images, etc. Sections must be created in order to keep ordered the documentation.
