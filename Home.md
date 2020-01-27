@@ -16,4 +16,4 @@ EBRD Legal Transition Programme is structured around six Work Pipelines:
 * Digital Public Procurement
 * Facilitating SMEs’ Participation in Electronic Public Tenders
 
-You may find additional information about the pipelines and the implemented projects in the following section: [EBRD Work Pipelines](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Work-Pipelines)
+You may find additional information about the pipelines and the implemented projects in the following section: [EBRD Work Pipelines](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Work-Pipelines).
