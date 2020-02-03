@@ -26,7 +26,9 @@ One of the most innovative features of MTender is the implementation of OCDS as 
 
 ### Project results and key achievements
 
-The MTender system involved around 3K of Contracting Authorities (coverage - 70%) and almost 5K of Economic Operators (coverage - 35%) registered, EUR 214 million awarded through MTender, almost 30% of concluded digital contracts. The total total savings achieved were EUR 25 million (by November 2019).
+Around 3,000 of Contracting Authorities (coverage - 70%) have been using MTender as the eProcurement system, even some of them being not obliged by Law to do it. Additionally, almost 5,000 of Economic Operators (coverage - 35%) have registered.
+
+By November 2019, some EUR 214 million were awarded through MTender, almost 30% of concluded digital contracts. The total total savings achieved were EUR 25 million.
 
 
 ***
