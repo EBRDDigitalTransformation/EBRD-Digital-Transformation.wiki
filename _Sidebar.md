@@ -2,7 +2,7 @@
 
 [**EBRD UNCITRAL Public Procurement Initiative**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-UNCITRAL-Public-Procurement-Initiative)
 
-* [**Prozorro.Sale**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Prozorro.Sale)
+* [**MTender**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/MTender)
 
 [**EBRD GPA Technical Cooperation Facility**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-GPA-Technical-Cooperation-Facility)
 
