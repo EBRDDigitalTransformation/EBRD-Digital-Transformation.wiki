@@ -1,6 +1,6 @@
 | Project name | Location | Beneficiary | Project dates | 
 | ------------ |:--------:| :----------:| :------------:|
-| MTender| Moldova | Government of the Republic of Moldova. Ministry of Finance | 2016-2020 |
+| MTender| Moldova | Ministry of Finance | 2016-2020 |
 
 
 ### Background 
