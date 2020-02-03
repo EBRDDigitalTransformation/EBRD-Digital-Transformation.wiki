@@ -26,3 +26,10 @@ xxxxxxxxxxx
 xxxxxxxxxxx
 
 ***
+
+### Additional Information
+
+* GitHub repository: 
+* Detailed case study
+
+***
