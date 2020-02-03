@@ -6,8 +6,6 @@ Yes, and there is a digital aspect to the GPA negotiations. Countries acceding t
 
 More about digital tools for GPA can be found here: []
 
-Resources developed: 
-
 | Project title | Information about the project |
 | --- | --- |
 | **xxx** | *[Wiki summary]()* , *[GitHub repository]()* , *[Detailed case study]()*  |
