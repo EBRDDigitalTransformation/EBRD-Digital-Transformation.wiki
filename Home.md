@@ -1,19 +1,14 @@
 Welcome to the EBRD Digital Transformation GitHub!
+EBRD introduction video 
+/www.ebrd.com/news/video/the-ebrd-an-introduction.html
 
-![EBRD logo](https://github.com/EBRDDigitalTransformation/DigitalTools/blob/master/Logos/European_Bank_for_Reconstruction_and_Development_EBRD_logo_wordmark.png)
+The European Bank for Reconstruction and Development (EBRD) was established in 1991 to help build a new, post-Cold War era in Central and Eastern Europe. It has since expanded to other transition economies and gained unique international investor expertise in fostering economic change by investing more than €150 billion in a total of over 6000 projects. 
+EBRD promotes democratic rule and market economy, sound commercial laws and strong institutions, all of which are integral to sustainable economic transition. Through Legal Transition Programme in the Office of the General Counsel, the Bank helps to create investor-friendly, transparent and predictable legal environments in the economies where we invest. The EBRD Legal Transition Programme works with reform-oriented governments and specialises in designing technical cooperation programmes to support regulatory reforms to sustainably transform local economies. 
+In the area of government commerce and public contracts technical cooperation projects aim to assist national reform leaders with designing modern policies and implementing digital reforms, from policy concepts to evidence-based results measurement. Frequently, a digital transformation of the entire sector or market is required and work on digital transformation is often collaborative and frequently multi-disciplinary. We found very enlightening that digital transformation reforms are more successful when lawyers, policy-makers and data scientists work together and created a lab zone where legal expertise, innovative economic thinking, data enthusiasm and Open Government values can mix easily.   
 
 
-The aim of this GitHub website is to disseminate the work packages related to the implementation of digital tools by the European Bank for Reconstruction and Development (EBRD) within the context of the EBRD Legal Transition Programme (LTP).
 
-The EBRD Legal Transition Programme is the EBRD’s initiative to contribute to the improvement of the investment climate in the Bank’s countries of operations by helping create an investor-friendly, transparent and predictable legal environment. LTP activities focus on the development of legal rules and the establishment of the legal institutions and culture on which a vibrant market-oriented economy depends. The EBRD LTP is successfully providing technical assistance for commercial law reform and developed a unique approach to policy advice that combines specialised legal assessments and dedicated country specific reform support projects with broader regional initiatives to increase the transition impact of reforms.
 
-EBRD Legal Transition Programme is structured around six Work Pipelines:
 
-* EBRD UNCITRAL Public Procurement Initiative
-* EBRD GPA Technical Cooperation Facility
-* Open Data Open Government in Public Procurement
-* Tribunal Skills for Public Procurement Review Bodies
-* Digital Public Procurement
-* Facilitating SMEs’ Participation in Electronic Public Tenders
 
-You may find additional information about the pipelines and the implemented projects in the following section: [EBRD Work Pipelines](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Work-Pipelines).
+This GitHub website aims to share experiences, problem-solving ideas and digital tools prototyped under the EBRD-funded technical cooperation projects: [EBRD-funded technical cooperation projects](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Work-Pipelines).
