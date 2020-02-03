@@ -1,0 +1,1 @@
+![https://github.com/EBRDDigitalTransformation/DigitalTools/blob/master/Logos/test%20mtender.jpg](MTender summary case study)
