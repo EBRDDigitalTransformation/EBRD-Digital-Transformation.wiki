@@ -1,4 +1,4 @@
-| Project name | Location | Beneficiary | Project dates | 
+| Project name | Location | Beneficiary | Duration | 
 | ------------ |:--------:| :----------:| :------------:|
 | MTender| Moldova | Ministry of Finance | 2016-2020 |
 
