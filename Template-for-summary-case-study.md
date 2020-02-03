@@ -30,6 +30,8 @@ xxxxxxxxxxx
 ### Additional Information
 
 * GitHub repository: 
-* Detailed case study
+* Detailed case study: 
+* Other websites: 
+
 
 ***
