@@ -1,6 +1,6 @@
-| Project name | Location | Beneficiary | Project dates | Work Pipeline |
-| ------------ |:--------:| :----------:| :------------:| :------------: |
-| name of the project| country where the project is located| Beneficiary institution| start-end | Work Pipeline |
+| Project name | Location | Beneficiary | Project dates | 
+| ------------ |:--------:| :----------:| :------------:|
+| name of the project| country where the project is located| Beneficiary institution| start-end |
 
 
 ### Background 
