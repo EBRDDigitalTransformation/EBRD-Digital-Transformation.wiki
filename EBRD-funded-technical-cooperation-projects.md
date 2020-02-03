@@ -15,12 +15,8 @@ Resources developed together with UNCITRAL Secretariat:
 
 | Project title | Information about the project |
 | --- | --- |
-| **Prozorro Sale** | *[Project summary](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Prozorro.Sale)* *[GitHub repository](https://github.com/EBRD-ProzorroSale)*  |
+| **Prozorro Sale** | *[Wiki summary](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Prozorro.Sale)* , *[GitHub repository](https://github.com/EBRD-ProzorroSale)* , *[Detailed case study]()*  |
 
-
-
-
-| Ukraine | **Prozorro Sale** | ProZorro.Sale is a pioneering approach to help governments tap into the hidden potential of their assets and generate more revenue for the state. With a radically transparent design, and with open and fair bidding, the online auction system allows government agencies to sell or lease items that were previously impossible or very inefficient to trade. Transactions through the system have added more than US$870 million to Ukraine’s national and local budgets in the last three years. |*[Project summary](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Prozorro.Sale)* *[GitHub repository](https://github.com/EBRD-ProzorroSale)* |
 
 ***
 
@@ -35,7 +31,7 @@ Resources developed:
 
 | Project title | Information about the project |
 | --- | --- |
-| xxx | xxx |
+| **xxx** | *[Wiki summary]()* , *[GitHub repository]()* , *[Detailed case study]()*  |
 
 ***
 
@@ -49,7 +45,7 @@ Resources developed:
 
 | Project title | Information about the project |
 | --- | --- |
-| xxx | xxx |
+| **xxx** | *[Wiki summary]()* , *[GitHub repository]()* , *[Detailed case study]()*  |
 
 More about ProZorro phenomenal success can be found here: [].
 In Ukraine the stakes for taxpayers are huge – annual public procurement budget is valued at up to US$ 20 billion. Following decades of concealment and corruption, which allowed the country’s ruling elite to exploit the state procurement system in their interests, 2015 brought two seismic shifts: Ukraine joined the World Trade Organization’s (WTO) Agreement on Government Procurement (GPA), and introduced an electronic procurement system for state purchasing of goods, works and services.
