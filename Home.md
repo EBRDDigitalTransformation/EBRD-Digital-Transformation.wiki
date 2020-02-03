@@ -7,4 +7,7 @@ EBRD promotes democratic rule and market economy, sound commercial laws and stro
 
 In the area of government commerce and public contracts technical cooperation projects aim to assist national reform leaders with designing modern policies and implementing digital reforms, from policy concepts to evidence-based results measurement. Frequently, a digital transformation of the entire sector or market is required and work on digital transformation is often collaborative and frequently multi-disciplinary. We found very enlightening that digital transformation reforms are more successful when lawyers, policy-makers and data scientists work together and created a lab zone where legal expertise, innovative economic thinking, data enthusiasm and Open Government values can mix easily.   
 
-This GitHub website aims to share experiences, problem-solving ideas and digital tools prototyped under the EBRD-funded technical cooperation projects: [EBRD-funded technical cooperation projects](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Work-Pipelines).
+This GitHub website aims to share experiences, problem-solving ideas and digital tools prototyped under the EBRD-funded technical cooperation projects: 
+* [EBRD UNCITRAL Public Procurement Initiative](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-UNCITRAL-Public-Procurement-Initiative)
+* [EBRD GPA Technical Cooperation Facility](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-GPA-Technical-Cooperation-Facility)
+* [EBRD Open Government Lab](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Open-Government-Lab)
