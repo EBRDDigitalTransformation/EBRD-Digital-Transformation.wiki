@@ -26,3 +26,10 @@ xxxxxxxxxxx
 xxxxxxxxxxx
 
 ***
+
+### Additional Information
+
+* GitHub repository: https://github.com/EBRD-ProzorroSale
+* Detailed case study: 
+* Other websites: https://prozorro.gov.ua/en
+***
