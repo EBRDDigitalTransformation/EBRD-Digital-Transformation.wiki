@@ -36,6 +36,7 @@ By November 2019, some EUR 214 million were awarded through MTender, almost 30% 
 ### Additional Information
 
 * [GitHub repository](https://github.com/MTendereProcurementSystem/MTender-Description/wiki)
+* [MTender Technical Documentation](https://mtendereprocurementsystem.github.io/MTender-Documentation/)
 * [Detailed case study](https://github.com/EBRDDigitalTransformation/DigitalTools/blob/master/Case%20studies/20200102_EBRD_MTender%20presentation_v4.0_EXECUTIVE.pptx)
 * Other websites: https://mtender.gov.md/
 
