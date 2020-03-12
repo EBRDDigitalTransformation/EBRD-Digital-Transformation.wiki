@@ -4,7 +4,7 @@ The completion of the GPA accession process generally involves two key elements.
 
 Yes, and there is a digital aspect to the GPA negotiations. Countries acceding to the GPA need to maintain an open (or at least non-discriminatory) electronic procurement systems, provide accessible information about public procurement opportunities covered by the Agreement and share annually statistical reporting on public procurement markets covered by the GPA’s open-to-international-trade commitments.
 
-More about digital tools for GPA can be found here: []
+More about digital tools for GPA can be found here:
 
 | Project title | Information about the project |
 | --- | --- |
