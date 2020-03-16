@@ -8,6 +8,5 @@ More about digital tools for GPA can be found here:
 
 | Project title | Information about the project |
 | --- | --- |
-| **xxx** | *[Wiki summary]()* , *[GitHub repository]()* , *[Detailed case study]()*  |
-
+| **Belarus: Public Procurement Reporting Module for the National eProcurement System/s** | *[Wiki summary](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki)* , *[GitHub repository](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics)* , *[Detailed case study](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/blob/master/SUMMARY_CASE%20STUDY_FOR%20GITHUB_BELARUS_PUBLIC%20PROCUREMENT%20REPORTING%20MODULE.pptx)*|
 ***
