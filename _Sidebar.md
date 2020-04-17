@@ -8,6 +8,8 @@
 
 * [**Belarus: Public Procurement Reporting Module**](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki)
 
+* [**Kazakhstan: Public Procurement Reporting Module**](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki)
+
 [**EBRD Open Government Lab**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Open-Government-Lab)
 
 [**Instructions to collaborate in EBRD Digital Transformation**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Instructions-to-collaborate-in-EBRD-Digital-Transformation)
