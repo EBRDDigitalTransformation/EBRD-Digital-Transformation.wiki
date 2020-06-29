@@ -4,8 +4,6 @@
 
 * [**MTender**](https://github.com/MTendereProcurementSystem/MTender-Description/wiki)
 
-    * [**MTender technical documentation**](https://mtendereprocurementsystem.github.io/MTender-Documentation/)
-
 [**EBRD GPA Technical Cooperation Facility**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-GPA-Technical-Cooperation-Facility)
 
 * [**Belarus: Public Procurement Reporting Module**](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki)
