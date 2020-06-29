@@ -10,7 +10,7 @@ Resources developed together with UNCITRAL Secretariat:
 
 | Project title | Information about the project |
 | --- | --- |
-| **MTender** | *[Wiki summary](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/MTender)* , *[GitHub repository](https://github.com/MTendereProcurementSystem/MTender-Description/wiki)* , *[Detailed case study](https://github.com/EBRDDigitalTransformation/DigitalTools/blob/master/Case%20studies/20200102_EBRD_MTender%20presentation_v4.0_EXECUTIVE.pptx)*  |
+| **MTender** | *[Wiki summary](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/MTender)* , *[GitHub repository](https://github.com/MTendereProcurementSystem/MTender-Description/wiki)* , *[Detailed case study](https://github.com/EBRDDigitalTransformation/DigitalTools/blob/master/Case%20studies/20200102_EBRD_MTender%20presentation_v4.0_EXECUTIVE.pptx)* , *[MTender Technical documentation](https://mtendereprocurementsystem.github.io/MTender-Documentation/)*|
 
 
 ***
