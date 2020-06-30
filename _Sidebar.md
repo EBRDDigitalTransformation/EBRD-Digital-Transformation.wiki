@@ -3,6 +3,7 @@
 [**EBRD UNCITRAL Public Procurement Initiative**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-UNCITRAL-Public-Procurement-Initiative)
 
 * [**MTender**](https://github.com/MTendereProcurementSystem/MTender-Description/wiki)
+* [**Moldova Open Contracting**](https://github.com/EBRD-MoldovaOpenContracting)
 
 [**EBRD GPA Technical Cooperation Facility**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-GPA-Technical-Cooperation-Facility)
 
