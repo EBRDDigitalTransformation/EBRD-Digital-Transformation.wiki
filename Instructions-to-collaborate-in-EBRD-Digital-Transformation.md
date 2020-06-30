@@ -1,6 +1,6 @@
 1. Create a Github account (if you already have one, you can avoid this step). Its username will be needed.
 
-2. Ask the manager Eliza Niewiadomska (NiewiadE@ebrd.com) to create a new Organization in the GitHub. The following information must be provided:
+2. Ask the manager, Eliza Niewiadomska (NiewiadE@ebrd.com), to create a new Organization in the GitHub. The following information must be provided:
     * The name of the Organization, which will be something similar to *EBRD-ProjectName*. Therefore, the URL of the Organization will be: https://github.com/EBRD-ProjectName.
     * The Github account of the collaborator.
   
