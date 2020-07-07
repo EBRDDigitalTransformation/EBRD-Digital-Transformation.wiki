@@ -2,17 +2,6 @@ EBRD Open Government Lab, has first started in 2015 in Ukraine in collaboration 
 
 Pilot projects are exploring Open Government approach to public policy and prototype rules and digital tools for shared/collaborative public service by public and private sector. Latest projects are testing open online marketplaces for buying and selling for public sector as well as data-driven reporting, monitoring and audit methodologies for government enforcement agencies. Lab pilot projects have been developed with Armenia, Belarus, Moldova, Kazakhstan, the Kyrgyz Republic, Slovak Republic and Ukraine.
 
-More about digital tools for Open Government can be found in [].
-
-Resources developed: 
-
-| Project title | Information about the project |
-| --- | --- |
-| **xxx** | *[Wiki summary]()* , *[GitHub repository]()* , *[Detailed case study]()*  |
-
-
-More about ProZorro phenomenal success can be found here:[]
-
 In Ukraine the stakes for taxpayers are huge – annual public procurement budget is valued at up to US$ 20 billion. Following decades of concealment and corruption, which allowed the country’s ruling elite to exploit the state procurement system in their interests, 2015 brought two seismic shifts: Ukraine joined the World Trade Organization’s (WTO) Agreement on Government Procurement (GPA), and introduced an electronic procurement system for state purchasing of goods, works and services.
 
 The EBRD Legal Transition Programme worked with the government on both initiatives throughout a time of great political turbulence in Ukraine. In 2012, the Bank started to support the Ukrainian government to navigate the Ukraine’s GPA negotiation process and promote adoption of the WTO public procurement policy standards. Upon successful completion of the GPA negotiations in September 2015, the focus of the EBRD support shifted to meeting GPA transparency standards in practice by introducing electronic public procurement and independent public procurement complaints mechanism. Recognising innovative ideas of civic activists from Maidan, the Bank supported the pilot of “ProZorro”, a new concept of the e-procurement system based on Open Contracting Data Standard. 
