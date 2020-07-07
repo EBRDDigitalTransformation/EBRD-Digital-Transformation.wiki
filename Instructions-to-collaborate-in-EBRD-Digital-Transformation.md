@@ -16,5 +16,5 @@
       * Prepare a wiki summary of the project following the recommended template: https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Template-for-summary-case-study
 
 5. Prepare a summary and detailed case studies for the project and place them in the GitHub repository, in accordance to the templates: 
-      * [Summary Case Study](https://github.com/EBRDDigitalTransformation/DigitalTools/blob/master/Case%20study%20templates/HUDDLE%20TEMPLATE_SUMMARY_CASE%20STUDY_FOR%20GITHUB.pptx)
-      * [Detailed Case study](https://github.com/EBRDDigitalTransformation/DigitalTools/blob/master/Case%20study%20templates/HUDDLE%20TEMPLATE_DETAILED_CASE%20STUDY_FOR%20GITHUB.docx)
+      * [Summary Case Study](https://github.com/EBRDDigitalTransformation/EBRD-Digital-Transformation/blob/master/TEMPLATES%20for%20Case%20studies/HUDDLE%20TEMPLATE_SUMMARY_CASE%20STUDY_FOR%20GITHUB.pptx)
+      * [Detailed Case study](https://github.com/EBRDDigitalTransformation/EBRD-Digital-Transformation/blob/master/TEMPLATES%20for%20Case%20studies/HUDDLE%20TEMPLATE_DETAILED_CASE%20STUDY_FOR%20GITHUB.docx)
