@@ -4,7 +4,7 @@
 
 * [**MTender**](https://github.com/MTender-Description/MTender/wiki)
 
-* [**Moldova Open Contracting**](https://github.com/EBRD-MoldovaOpenContracting)
+* [**Moldova Open Contracting**](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load)
 
 [**EBRD GPA Technical Cooperation Facility**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-GPA-Technical-Cooperation-Facility)
 
