@@ -11,8 +11,8 @@
 * [**Belarus: Public Procurement Reporting Module**](https://github.com/EBRD-GPA-TC-Facility/Belarus-OCDS-Transformation-and-Analytics/wiki)
 * [**Kazakhstan: Public Procurement Reporting Module**](https://github.com/EBRD-GPA-TC-Facility/Kazakhstan-OCDS-Transformation-and-Analytics/wiki)
 * [**Kyrgyz Republic: Implementation OCDS for Monitoring and Public Access to Public Procurement Information**](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki)
-* [**Kyrgyz Republic: Developing and Piloting of New Audit Methodology for Electronic Public Tenders**] (https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/wiki)
-* [**Ukraine: Development of online data-driven monitoring methodologies and piloting analytical and monitoring tools**] (https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-tools/wiki)
+* [**Kyrgyz Republic: Developing and Piloting of New Audit Methodology for Electronic Public Tenders**](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/wiki)
+* [**Ukraine: Development of online data-driven monitoring methodologies and piloting analytical and monitoring tools**](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-tools/wiki)
 
 [**EBRD Open Government Lab**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Open-Government-Lab)
 
