@@ -2,6 +2,8 @@
 
 [**EBRD UNCITRAL Public Procurement Initiative**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-UNCITRAL-Public-Procurement-Initiative)
 
+* [**OCDS UNCITRAL Open Networking Digital Procurement**](https://github.com/EBRDDigitalTransformation/EBRD-Digital-Transformation/wiki/OCDS-UNCITRAL-Open-Networking-Digital-Procurement)
+
 * [**MTender**](https://github.com/MTender-Description/MTender/wiki)
 
 * [**Moldova: Policy and Business Advice and Support in Legislative Drafting for eProcurement Reforms**](https://github.com/EBRD-MoldovaOpenContracting/Moldova-Data-Load/wiki)
