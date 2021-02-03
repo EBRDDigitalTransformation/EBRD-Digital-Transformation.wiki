@@ -118,6 +118,6 @@ Functionality of an open networking digital procurement systems are designed for
 
 ## Additional information
 ------
-- [GitHub repository](https://github.com/)
+- [GitHub repository](https://github.com/OCDS-UNCITRAL-ONDP-Source-Code)
 - [Summary case study](https://github.com/)
 - [Detailed case study](https://github.com/) 
