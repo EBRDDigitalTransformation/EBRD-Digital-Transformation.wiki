@@ -21,6 +21,6 @@
 [**EBRD Open Government Lab**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-Open-Government-Lab)
 
 * [**Kyrgyz Republic: Developing and Piloting of New Audit Methodology for Electronic Public Tenders**](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/wiki)
-* [**Ukraine: Development of online data-driven monitoring methodologies and piloting analytical and monitoring tools**](https://github.com/EBRD-ProzorroA7-RiskIndicators-SASU/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-tools)
+* [**Ukraine: Development of online data-driven monitoring methodologies and piloting analytical and monitoring tools**](https://github.com/EBRD-ProzorroA7-RiskIndicators-SASU/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-tools/wiki)
 
 [**Instructions to collaborate in EBRD Digital Transformation**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Instructions-to-collaborate-in-EBRD-Digital-Transformation)
