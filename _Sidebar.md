@@ -23,5 +23,6 @@
 * [**Kyrgyz Republic: Developing and Piloting of New Audit Methodology for Electronic Public Tenders**](https://github.com/EBRD-KyrgyzRepublic-ODSMandPAPP/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/wiki)
 * [**Ukraine: Development of online data-driven monitoring methodologies and piloting analytical and monitoring tools**](https://github.com/EBRD-ProzorroA7-RiskIndicators-SASU/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-tools/wiki)
 * [**Ukraine: Development of project management reporting tool**](https://github.com/EBRD-Collaborator/Project-Manager-Reporting-Tool/wiki)
+* [**Jordan: OCDS Extension for Bidder Information and Qualification Forms](https://github.com/EBRD-Collaborator/nepco_qualification_requirements/wiki)
 
 [**Instructions to collaborate in EBRD Digital Transformation**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/Instructions-to-collaborate-in-EBRD-Digital-Transformation)
