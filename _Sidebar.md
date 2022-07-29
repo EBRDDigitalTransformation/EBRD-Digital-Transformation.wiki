@@ -2,7 +2,7 @@
 
 [**EBRD UNCITRAL Public Procurement Initiative**](https://github.com/EBRDDigitalTransformation/DigitalTools/wiki/EBRD-UNCITRAL-Public-Procurement-Initiative)
 
-* [**OCDS UNCITRAL Open Networking Digital Procurement**](https://github.com/EBRDDigitalTransformation/EBRD-Digital-Transformation/wiki/OCDS-UNCITRAL-Open-Networking-Digital-Procurement)
+* [**OCDS UNCITRAL Open Networking Digital Procurement**](https://github.com/EBRDDigitalTransformation/OCDS-UNCITRAL-Open-Networking-Digital-Procurement/wiki)
 
 * [**MTender**](https://github.com/MTender-Description/MTender/wiki)
 
